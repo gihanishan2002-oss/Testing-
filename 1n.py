@@ -31,6 +31,7 @@ m2 = float(input("Enter Module 2 Mark: "))
 m3 = float(input("Enter Module 3 Mark: "))
 
 average = (m1 + m2 + m3) / 3
+total = m1 + m2 + m3
 
 if average >= 75:
     grade = "Distinction"
@@ -41,3 +42,5 @@ else:
 
 print(f"Average : {average:.2f}")
 print("Grade :", grade)
+print(f"Total Marks: {total:.2f}")
+print("\n--- Student Result ---")
